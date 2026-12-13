@@ -195,7 +195,7 @@ interface SerenityPricingProps {
 const defaults = {
     showHeader: true,
     title: 'Pricing',
-    description: 'Start with a free trial, no credit card required and pay-as-you-go.',
+    description: 'Start with a free trial and pay-as-you-go.',
     showCTA: true,
     ctaText: 'Get Started',
     ctaUrl: 'https://hub.serenitystar.ai',
