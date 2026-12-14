@@ -67,7 +67,7 @@ Pass an options object as the second argument to configure the component:
 |---|---|---|---|
 | `showHeader` | `boolean` | `true` | Show or hide the title and description above the plans. |
 | `title` | `string` | `"Pricing"` | Heading text displayed above the plans. |
-| `description` | `string` | `"Start with a free trial, no credit card required and pay-as-you-go."` | Subtitle text below the heading. |
+| `description` | `string` | `"Start with a free trial and pay-as-you-go."` | Subtitle text below the heading. |
 | `showCTA` | `boolean` | `true` | Show or hide the call-to-action button on each plan. |
 | `ctaText` | `string` | `"Get Started"` | Label for the CTA button. |
 | `ctaUrl` | `string` | `"https://hub.serenitystar.ai"` | URL the CTA buttons link to. |

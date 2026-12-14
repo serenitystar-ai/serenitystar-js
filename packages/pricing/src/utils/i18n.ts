@@ -14,7 +14,7 @@ type I18nStrings = {
 const translations: Record<string, I18nStrings> = {
   en: {
     title: "Pricing",
-    description: "Start with a free trial, no credit card required and pay-as-you-go.",
+    description: "Start with a free trial and pay-as-you-go.",
     ctaText: "Get Started",
     loading: "Loading pricing plans...",
     error: "Error",
@@ -26,7 +26,7 @@ const translations: Record<string, I18nStrings> = {
   },
   es: {
     title: "Precios",
-    description: "Comienza con una prueba gratuita, sin tarjeta de crédito y paga según tu uso.",
+    description: "Comienza con una prueba gratuita y paga según tu uso.",
     ctaText: "Comenzar",
     loading: "Cargando planes de precios...",
     error: "Error",
